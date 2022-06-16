@@ -1,6 +1,3 @@
-
-## API Reference
-
 #### Set Screen
 
 *HTTP Endpoin*
