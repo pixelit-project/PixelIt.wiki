@@ -1,4 +1,4 @@
-#### Set Screen
+### Set Screen
 
 *HTTP Endpoin*
 ```
@@ -9,7 +9,7 @@
   MasterTopic/setScreen
 ```
 
-### Text
+#### Text
 ```json
 {
     "text": {
