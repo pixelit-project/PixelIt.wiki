@@ -10,7 +10,7 @@
 ```
 
 #### Example calls
-##### Calling the internal clock with a fade animation:
+**Calling the internal clock with a fade animation:**
 ```json
 {
     "switchAnimation": {
@@ -27,7 +27,7 @@
 }
 ```
 
-##### Call fade animation, image and text:
+**Call fade animation, image and text:**
 
 ```json
 {
