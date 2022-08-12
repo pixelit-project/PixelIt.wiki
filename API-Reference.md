@@ -93,11 +93,39 @@
 | Parameter             | Type               | Values                           |Description                                |
 | :----                 | :----              | :----                            | :----                                     |
 | `textString`          | `String`           |                                  |**Required**. Displayed Text               |
-| `scrollText`          | `Boolean / String` | `true / false / "auto"`          |**Default false** Big ront                 |
+| `scrollText`          | `Boolean / String` | `true / false / "auto"`          |**Override of the default** Big front                 |
 | `scrollTextDelay`     | `Integer`          | `1 - 9999`                       |**Required (when scrollText is used)**     |
 | `centerText`          | `Boolean`          | `true / false`                   |**Required**                               |
 | `position`            | `JSON`             | `{"x":8, "y":1}`                 |**Required**                               |
 | `color`               | `JSON`             | `{"r":255, "g":255, "b":255},`   |**Required (or hexColor)**                 |
 | `hexColor`            | `String`           | `#FFFFFF`                        |**since v0.3.2**  Alternatively to color   |
 
+#### Clock
+
+```json
+{
+    "clock": {
+        "show": true, 
+        "switchAktiv": true,
+        "switchSec": 5,
+        "withSeconds": true,
+        "drawWeekDays": true,
+        "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+        },       
+        "hexColor": "#FFFFFF"
+    }
+}
+```
+
+| Parameter             | Type               | Values                           |Description                                |
+| :----                 | :----              | :----                            | :----                                     |
+| `show`                | `Boolean`          | `true / false`                   |**Required**                               |
+| `switchAktiv`         | `Boolean`          | `true / false`                   |Switch clock/date                          |
+| `switchSec`           | `Integer`          | `1 - 9999`                       |Switch clock/date in seconds               |
+| `drawWeekDays`        | `Boolean`          | `true / false`                   |**since v1.1.0** Draw weekdays             |
+| `color`               | `JSON`             | `{"r":255, "g":255, "b":255},`   |Color of Clock (or hexColor)               |
+| `hexColor`            | `String`           | `#FFFFFF`                        |**since v0.3.2**  Alternatively to color   |
 
